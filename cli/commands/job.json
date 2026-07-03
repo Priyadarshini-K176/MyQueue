@@ -1,0 +1,8 @@
+{
+    "type": "SEND_EMAIL",
+    "priority": 5,
+    "payload": {
+        "to": "sample@gmail.com",
+        "subject": "Hello QueueForge"
+    }
+}

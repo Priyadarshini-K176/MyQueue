@@ -1,0 +1,32 @@
+.metric-card{
+
+    flex:1;
+    min-width:180px;
+
+    background:white;
+
+    border-radius:8px;
+
+    padding:20px;
+
+    box-shadow:0 2px 8px rgba(0,0,0,.1);
+
+}
+
+.metric-card h3{
+
+    color:#666;
+
+    margin-bottom:15px;
+
+    font-size:18px;
+
+}
+
+.metric-card h1{
+
+    color:#1f2937;
+
+    font-size:40px;
+
+}

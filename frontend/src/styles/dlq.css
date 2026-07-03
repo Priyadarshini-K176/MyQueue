@@ -1,0 +1,74 @@
+.dlq{
+
+    padding:30px;
+
+}
+
+.dlq h1{
+
+    margin-bottom:25px;
+
+}
+
+.loading{
+
+    padding:30px;
+
+}
+
+.dlq table{
+
+    width:100%;
+
+    border-collapse:collapse;
+
+    background:white;
+
+}
+
+.dlq th{
+
+    background:#1f2937;
+
+    color:white;
+
+}
+
+.dlq th,
+.dlq td{
+
+    padding:14px;
+
+    border:1px solid #ddd;
+
+    text-align:left;
+
+}
+
+.dlq tr:nth-child(even){
+
+    background:#f7f7f7;
+
+}
+
+.dlq button{
+
+    padding:8px 15px;
+
+    cursor:pointer;
+
+    border:none;
+
+    background:#2563eb;
+
+    color:white;
+
+    border-radius:4px;
+
+}
+
+.dlq button:hover{
+
+    background:#1d4ed8;
+
+}
